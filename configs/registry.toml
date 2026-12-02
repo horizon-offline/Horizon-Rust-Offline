@@ -1,0 +1,5 @@
+[instance]
+runtime = "rust-java-26.3"
+lockfile = "default.hpack"
+ipv6_peer_host = true
+max_concurrent_streams = 4
